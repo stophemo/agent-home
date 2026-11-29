@@ -1,1 +1,11 @@
 .DS_Store
+.env
+.env.*
+auth.json
+settings.json
+mcp.json
+config.toml
+*.key
+*.pem
+*.p12
+*.pfx
