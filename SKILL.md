@@ -9,7 +9,7 @@ description: 在新设备上恢复用户的 AI Agent 环境：克隆 agent-home 
 
 - 用户在新设备上给出 `https://github.com/stophemo/agent-home`，要求恢复环境。
 - 用户要求把 agent-home 里的配置、Skills、MCP、规则应用到当前机器。
-- 用户换了电脑，想按原来的使用习惯快速搭好 Agent 环境。
+- 用户跨设备时，想快速搭建自己习惯的 Agent 工作环境。
 
 ## 原则
 
