@@ -2,6 +2,8 @@
 
 新设备初始化脚本。
 
+如果用户把仓库链接发给 AI，AI 应先读取根目录的 `SKILL.md`，按那里的步骤确认和执行，不要直接运行脚本。
+
 ```bash
 git clone https://github.com/stophemo/agent-home.git ~/Documents/project/agent-home
 ~/Documents/project/agent-home/bootstrap/install.sh
